@@ -1,0 +1,12 @@
+transformers 
+torch 
+accelerate 
+tqdm 
+sentencepiece 
+safetensors
+unsloth 
+datasets 
+trl 
+transformers 
+accelerate 
+bitsandbytes
